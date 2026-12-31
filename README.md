@@ -373,6 +373,7 @@ Partiamo!
         - PLANB NETWORK https://planb.network/it/
         - VILLAGGIO BITCOIN https://www.villaggiobitcoin.it/
         - QUIZ SU BITCOIN https://accademiasatoshi.com/
+		- Discover BTC — laboratorio didattico interattivo (IT/EN) su Bitcoin: 21 stanze, quiz, percorsi guidati didattici, glossario e privacy; gratuito, senza account. https://discover-btc.pages.dev
 
 
 - ## **4 - Tutorial**
